@@ -11,4 +11,108 @@ html, body, #root {
 }
 body{
   background: #111;
+   height: 100%;
+  width: 100%;
+}
+
+.parent{
+  display: flex;
+  min-height: 100%;
+  width: 100%;
+  background: #111;
+  padding : 30px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card{
+  height: 280px;
+  width: 200px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card .top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.top{
+  position: relative;
+}
+.top img{
+ height: 32px;
+ width: 30px;
+ border-radius: 50%;
+ border: 1px solid #111;
+ 
+}
+.save-btn{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-color: #dadada;
+  border: 1px solid #dadada;
+  padding:3px 6px;
+  border-radius: 3px;
+  color: #b1b1b1;
+}
+.card.center{
+padding: 10px;
+}
+.center h3{
+  font-size: 17px;
+  font-weight: 500;
+  color: #111;
+}
+.center h3 span{
+  font-size: 9px;
+  font-weight: 400;
+  color: #aaa;
+}
+.center h2{ 
+  font-size: 16px;
+  color: #111;
+}
+.center .tag{
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+.center .tag h4{
+  font-size: 10px;
+  background: #dadada;
+  color: #111;
+  font-weight: 500;
+  padding: 3px 5px;
+  border-radius: 3px;
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1.5px solid #d7d7d7;
+  padding-top: 15px;
+}
+.bottom div h3{
+  font-size: 16px;   
+  color: #111;
+}
+.bottom div p{
+  font-size: 10px;
+  color: #111;
+}
+.bottom button{
+  background: #111;
+  color: #b1b1b1;
+  border: none;
+  padding:3px 6px;
+  border-radius: 5px;
+  column-width: 600px;
 }
